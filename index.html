@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carson Ka-Shun Hung · CV</title>
+  <meta name="description" content="Carson Ka-Shun Hung: product, project and partnership leader in Hong Kong.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/press-start-2p/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gamifiedui-css@0.4/dist/gamifiedui.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gamifiedui-icons@0.2/src/all.css">
+  <style>
+    body {
+      min-height: 100dvh;
+      background: var(--color-gx-page);
+      color: var(--color-gx-on-page);
+      font-family: var(--font-gx-body);
+      line-height: 1.6;
+    }
+    .cv { max-width: 64rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; display: grid; gap: 1.5rem; }
+    .cv-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .cv-top p { margin: 0; font-family: var(--font-gx); font-size: var(--gx-text-sm); }
+    .cv-hero { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 14rem) 1fr; align-items: start; }
+    .cv-hero h1 { margin: 0; font-family: var(--font-gx); font-size: var(--gx-text-lg); line-height: 1.6; }
+    .cv-class { margin: 0.5rem 0 0; font-family: var(--font-gx); font-size: var(--gx-text-sm); color: var(--color-gx-accent); }
+    .cv-meta { margin: 0.75rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .cv-stats { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .cv-stats .gx-chip { display: inline-flex; align-items: center; gap: 0.5rem; }
+    .cv-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .cv-grid-2 { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+    .cv-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0 1rem; }
+    .cv-sub { margin: 1rem 0 0.25rem; font-family: var(--font-gx); font-size: var(--gx-text-sm); }
+    .cv-title-icon { display: flex; align-items: center; gap: 0.5rem; }
+    .cv .gx-card > .gx-icon { margin-bottom: 0.5rem; }
+    .cv-card-body { display: block; margin-top: 0.5rem; font-size: 0.875rem; }
+    .cv-edu { display: grid; gap: 0.75rem; }
+    .cv-edu li { display: flex; gap: 0.75rem; align-items: center; }
+    .cv-edu strong { display: block; }
+    .cv-pubs { padding-left: 1.25rem; list-style: decimal; display: grid; gap: 0.75rem; }
+    .cv-pubs em { font-style: italic; }
+    .cv a:not([class]) { text-decoration: underline; text-underline-offset: 2px; }
+    .cv .gx-objective[data-done] .gx-objective-text { text-decoration: none; opacity: 1; }
+    .cv-foot { text-align: center; font-size: 0.875rem; }
+    @media (max-width: 40rem) {
+      .cv-hero { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+      .cv-meta, .cv-stats, .cv-actions { justify-content: center; }
+    }
+    @media print {
+      .cv-actions { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="cv">
+
+    <header class="cv-top">
+      <p>Player select · CV 2026</p>
+    </header>
+
+    <section class="gx-panel cv-hero" aria-labelledby="name">
+      <figure class="gx-frame gx-frame-cover gx-frame-square gx-rarity-legendary">
+        <img src="carson.jpg" alt="Pixel-art portrait of Carson Hung">
+        <figcaption class="gx-frame-caption">Legendary</figcaption>
+      </figure>
+      <div>
+        <h1 id="name">Carson Ka-Shun Hung</h1>
+        <p class="cv-class">Class: Product, project and partnership leader</p>
+        <div class="cv-meta">
+          <span class="gx-badge gx-badge-primary">Lv 20+ · since 2005</span>
+          <span class="gx-badge">North Point, Hong Kong</span>
+          <span class="gx-badge gx-badge-success">Ph.D. HKU</span>
+        </div>
+        <ul class="cv-stats">
+          <li class="gx-chip"><span class="gx-icon gx-icon-sm gx-ia-chat gx-icon-hover-play" aria-hidden="true"></span><strong>200+</strong> consultations a year</li>
+          <li class="gx-chip"><span class="gx-icon gx-icon-sm gx-ia-coin gx-icon-hover-play" aria-hidden="true"></span><strong>30+</strong> funded initiatives</li>
+          <li class="gx-chip"><span class="gx-icon gx-icon-sm gx-ia-mobile gx-icon-hover-play" aria-hidden="true"></span><strong>60+</strong> apps shipped</li>
+          <li class="gx-chip"><span class="gx-icon gx-icon-sm gx-ia-lecture gx-icon-hover-play" aria-hidden="true"></span><strong>13</strong> AI workshops</li>
+        </ul>
+        <div class="cv-actions">
+          <a class="gx-btn gx-btn-primary" href="mailto:carsonks@gmail.com"><span class="gx-icon gx-icon-sm gx-ia-mail gx-icon-hover-play" aria-hidden="true"></span>Email</a>
+          <a class="gx-btn" href="https://github.com/carsonhung"><span class="gx-icon gx-icon-sm gx-ia-link gx-icon-hover-play" aria-hidden="true"></span>GitHub</a>
+          <a class="gx-btn gx-btn-ghost" href="https://carsonhung.github.io/gamifiedUI/"><span class="gx-icon gx-icon-sm gx-ia-game-console gx-icon-hover-play" aria-hidden="true"></span>gamifiedUI</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="gx-textbox">
+      <p class="gx-textbox-speaker">Carson</p>
+      <p class="gx-textbox-text">I take ideas from stakeholder discovery to live platforms. At TALIC, HKU, I help run 30+ funded teaching-and-learning initiatives across 6 faculties and 12+ units, from consultation and scoping to launch, training and support.</p>
+    </div>
+
+    <div class="cv-grid-2">
+      <section class="gx-panel" aria-labelledby="board-title">
+        <h2 id="board-title" class="gx-panel-title">Leaderboard · players served</h2>
+        <div class="gx-table-wrap">
+          <table class="gx-table">
+            <thead><tr><th scope="col">#</th><th scope="col">Product</th><th scope="col" class="gx-table-num">Users</th></tr></thead>
+            <tbody>
+              <tr><td><span class="gx-rank gx-rank-1">1</span></td><td>Vox</td><td class="gx-table-num">2,000–4,000</td></tr>
+              <tr><td><span class="gx-rank gx-rank-2">2</span></td><td>PEP</td><td class="gx-table-num">~2,000</td></tr>
+              <tr><td><span class="gx-rank gx-rank-3">3</span></td><td>TALICChatbot</td><td class="gx-table-num">1,600+</td></tr>
+              <tr><td><span class="gx-rank">4</span></td><td>Telemedicine</td><td class="gx-table-num">600+</td></tr>
+              <tr><td><span class="gx-rank">5</span></td><td>AI-VR Nurse</td><td class="gx-table-num">300+</td></tr>
+              <tr><td><span class="gx-rank">6</span></td><td>VR Public Speaking</td><td class="gx-table-num">200+</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="gx-quest" aria-labelledby="ach-title">
+        <h2 id="ach-title" class="gx-quest-title cv-title-icon"><span class="gx-icon gx-icon-sm gx-ia-trophy" aria-hidden="true"></span>Achievements unlocked</h2>
+        <ul class="gx-quest-list">
+          <li class="gx-objective" data-done><span class="gx-objective-text">My Top 10 Favorite Hong Kong Apps Award: Chinese Characters Fly</span><span class="sr-only">(done)</span></li>
+          <li class="gx-objective" data-done><span class="gx-objective-text">Featured in PC Magazine: Maths Factor</span><span class="sr-only">(done)</span></li>
+          <li class="gx-objective" data-done><span class="gx-objective-text">iCare Award: Amy Book series</span><span class="sr-only">(done)</span></li>
+          <li class="gx-objective" data-done><span class="gx-objective-text">5 sessions at HKU AI4TL 2025</span><span class="sr-only">(done)</span></li>
+          <li class="gx-objective" data-done><span class="gx-objective-text">Open-sourced a Moodle LTI 1.3 package</span><span class="sr-only">(done)</span></li>
+          <li class="gx-objective" data-done><span class="gx-objective-text">Consultations this year</span><span class="gx-objective-count">200+</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="gx-panel" aria-labelledby="quest-title">
+      <h2 id="quest-title" class="gx-panel-title">Quest log · experience</h2>
+      <details class="gx-accordion" name="jobs" open>
+        <summary><span>E-Learning Technologist (Lecturer grade), TALIC, HKU</span><span class="gx-accordion-meta">2023–now</span></summary>
+        <div class="gx-accordion-body">Stakeholder consultation, product scoping, faculty enablement and delivery of university-wide learning platforms. Account relationships across Medicine, Dentistry, Arts, Education, Engineering, Law, CEDARS and joint-university partners.</div>
+      </details>
+      <details class="gx-accordion" name="jobs">
+        <summary><span>Web Developer (IT Officer grade), TALIC/TELI, HKU</span><span class="gx-accordion-meta">2021–2023</span></summary>
+        <div class="gx-accordion-body">Built and launched faculty-facing products and moved several into ongoing operations.</div>
+      </details>
+      <details class="gx-accordion" name="jobs">
+        <summary><span>Project Manager (IT Officer grade), School of Public Health, HKU</span><span class="gx-accordion-meta">2020–2021</span></summary>
+        <div class="gx-accordion-body">Delivered a multi-phase app roadmap for Jockey Club SMART Family-Link: NGO stakeholder management, UX, launch and analytics for social-work practice.</div>
+      </details>
+      <details class="gx-accordion" name="jobs">
+        <summary><span>Senior Research Assistant, TELI, HKU</span><span class="gx-accordion-meta">2019</span></summary>
+        <div class="gx-accordion-body">Research support for technology-enhanced learning.</div>
+      </details>
+      <details class="gx-accordion" name="jobs">
+        <summary><span>Business Development Manager, Awitch Handmade Limited</span><span class="gx-accordion-meta">2015–2019</span></summary>
+        <div class="gx-accordion-body">Client relationships, opportunity development and SME operations.</div>
+      </details>
+      <details class="gx-accordion" name="jobs">
+        <summary><span>Business Development Manager, Applusoft Limited</span><span class="gx-accordion-meta">2010–2015</span></summary>
+        <div class="gx-accordion-body">Hong Kong Science Park Incu-App incubatee. Mobile product development, pitches, events, workshops and app-store promotion. Shipped award-winning education titles.</div>
+      </details>
+      <details class="gx-accordion" name="jobs">
+        <summary><span>Teaching and research appointments, HKU</span><span class="gx-accordion-meta">2005–2011</span></summary>
+        <div class="gx-accordion-body">Instructor for iPhone development workshops; teaching assistant and tutor in systems programming, network security, information engineering and telecommunications; research in sensor networks and grid computing.</div>
+      </details>
+    </section>
+
+    <section class="gx-panel" aria-labelledby="loot-title">
+      <h2 id="loot-title" class="gx-panel-title">Inventory · products and projects</h2>
+      <ul class="gx-card-grid" style="--gx-card-grid-min: 17rem">
+        <li><a class="gx-card gx-rarity-legendary" href="https://vcllcbot.hku.hk">
+          <span class="gx-icon gx-ia-bot gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">AI platforms</span>
+          <span class="gx-card-meta">Legendary · 1,600+ users</span>
+          <span class="cv-card-body">TALICChatbot: HKU-controlled GenAI with Moodle integration and teacher-customised agents. Planmaster AI for lesson plans. AI Live Transcribe for events.</span>
+        </a></li>
+        <li><a class="gx-card gx-rarity-legendary" href="https://pep.hku.hk">
+          <span class="gx-icon gx-ia-write gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Assessment at scale</span>
+          <span class="gx-card-meta">Legendary · 4,000+ students</span>
+          <span class="cv-card-body">Vox: peer evaluation, AI feedback and micro-LMS. PEP: peer evaluation across 30 courses. Learnity: reflection and moderated community.</span>
+        </a></li>
+        <li><a class="gx-card gx-rarity-epic" href="https://telemedicine.talic.hku.hk">
+          <span class="gx-icon gx-ia-heartbeat gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Health simulation</span>
+          <span class="gx-card-meta">Epic · 900+ students</span>
+          <span class="cv-card-body">AI-powered VR Nurse: 4 VR games and 3 AI scenarios. Certified Telemedicine curriculum for MBBS. Colonoscopy, eye, ECG and GenAI escape-room sims.</span>
+        </a></li>
+        <li><a class="gx-card gx-rarity-epic" href="https://vrlang.talic.hku.hk">
+          <span class="gx-icon gx-ia-microphone gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Language and communication</span>
+          <span class="gx-card-meta">Epic · 10+ courses</span>
+          <span class="cv-card-body">AI-assisted VR Public Speaking, multimodal presentations, corpus chatbots, Chinese writing, Mandarin and workplace communication.</span>
+        </a></li>
+        <li><a class="gx-card gx-rarity-rare" href="https://tdg.hku.hk">
+          <span class="gx-icon gx-ia-university gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">University systems</span>
+          <span class="gx-card-meta">Rare · campus-wide</span>
+          <span class="cv-card-body">Teaching Development Grant applications, Teaching Excellence Awards workflow, Common Core Course Planner and HKU OpenEdX certification.</span>
+        </a></li>
+        <li><a class="gx-card gx-rarity-rare" href="https://github.com/carsonhung/lti-moodle-integration">
+          <span class="gx-icon gx-ia-link gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Platform distribution</span>
+          <span class="gx-card-meta">Rare · open source</span>
+          <span class="cv-card-body">A portable Moodle LTI 1.3 package so small applications can run inside an LMS.</span>
+        </a></li>
+        <li><div class="gx-card gx-rarity-rare">
+          <span class="gx-icon gx-ia-hospital gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Public-health delivery</span>
+          <span class="gx-card-meta">Rare · NGO partners</span>
+          <span class="cv-card-body">Jockey Club SMART Family-Link game apps: emotion recognition, mindfulness, parenting, CBT activities, intake visualisation and monthly usage reports.</span>
+        </div></li>
+        <li><div class="gx-card gx-rarity-legendary">
+          <span class="gx-icon gx-ia-mobile gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Consumer products</span>
+          <span class="gx-card-meta">Legendary · 60+ apps</span>
+          <span class="cv-card-body">Chinese, English and Maths learning apps on the Apple, Google and Windows stores.</span>
+        </div></li>
+        <li><div class="gx-card gx-rarity-common">
+          <span class="gx-icon gx-ia-lecture gx-icon-hover-play" aria-hidden="true"></span>
+          <span class="gx-card-title">Client enablement</span>
+          <span class="gx-card-meta">Common · every week</span>
+          <span class="cv-card-body">200+ consultations a year and 13 workshops on automation, AI agents, vibe coding and prompt engineering.</span>
+        </div></li>
+      </ul>
+    </section>
+
+    <div class="cv-grid-2">
+      <section class="gx-panel" aria-labelledby="skills-title">
+        <h2 id="skills-title" class="gx-panel-title">Skill tree</h2>
+        <h3 class="cv-sub">Clients and partnerships</h3>
+        <div class="cv-chips">
+          <span class="gx-chip">Discovery</span><span class="gx-chip">Requirements</span><span class="gx-chip">Stakeholder alignment</span>
+          <span class="gx-chip">Workshops</span><span class="gx-chip">Training</span><span class="gx-chip">Handover and support</span>
+        </div>
+        <h3 class="cv-sub">Portfolio delivery</h3>
+        <div class="cv-chips">
+          <span class="gx-chip gx-chip-warning">Multi-project roadmaps</span><span class="gx-chip gx-chip-warning">TDG / TDLEG / IICA / FITE grants</span>
+          <span class="gx-chip gx-chip-warning">Launch and operations</span><span class="gx-chip gx-chip-warning">Analytics</span><span class="gx-chip gx-chip-warning">App-store publishing</span>
+        </div>
+        <h3 class="cv-sub">Technology</h3>
+        <div class="cv-chips">
+          <span class="gx-chip gx-chip-primary">GenAI / LLM agents</span><span class="gx-chip gx-chip-primary">Vue</span><span class="gx-chip gx-chip-primary">React</span>
+          <span class="gx-chip gx-chip-primary">Node</span><span class="gx-chip gx-chip-primary">Flutter</span><span class="gx-chip gx-chip-primary">Unity</span>
+          <span class="gx-chip gx-chip-primary">Meta Quest</span><span class="gx-chip gx-chip-primary">Moodle / OpenEdX / LTI</span>
+          <span class="gx-chip gx-chip-primary">Docker</span><span class="gx-chip gx-chip-primary">Git</span><span class="gx-chip gx-chip-primary">AWS</span>
+        </div>
+      </section>
+
+      <section class="gx-panel" aria-labelledby="edu-title">
+        <h2 id="edu-title" class="gx-panel-title">Training grounds · education</h2>
+        <ul class="cv-edu">
+          <li><span class="gx-icon gx-ia-medal-gold" aria-hidden="true"></span><span><strong>Ph.D., Electrical and Electronic Engineering</strong>The University of Hong Kong, 2009. Wireless sensor networks.</span></li>
+          <li><span class="gx-icon gx-i-medal-silver" aria-hidden="true"></span><span><strong>M.Sc., Electrical Engineering</strong>Columbia University, 2005.</span></li>
+          <li><span class="gx-icon gx-i-medal-bronze" aria-hidden="true"></span><span><strong>B.Eng., Computer Engineering</strong>The University of Hong Kong, 2003.</span></li>
+        </ul>
+        <hr class="gx-divider">
+        <p>Referees available on request.</p>
+      </section>
+    </div>
+
+    <section class="gx-panel" aria-labelledby="pubs-title">
+      <h2 id="pubs-title" class="gx-panel-title">Lore · selected co-authored publications</h2>
+      <ol class="cv-pubs">
+        <li>S.L. Chan et al., "Empowering healthcare students in online interprofessional learning through virtual reality educational technology: A randomised controlled cross-over trial," <em>Nurse Education Today</em>, vol. 164, 107134, 2026.</li>
+        <li>M.M.K. Chan et al., "AI-Powered Virtual Reality Simulation for Clinical Handover Training: A Development Framework," <em>Nurse Educator</em>, vol. 51, no. 1, 2026.</li>
+        <li>S. M.-M. Sit et al., "Gamified strength recognition and quiz to enhance COVID-19 prevention knowledge and behaviors, and family well-being," <em>Games for Health Journal</em>, 2024.</li>
+        <li>K.-S. Hung and K.-S. Lui, "On Perimeter Coverage in Wireless Sensor Networks," <em>IEEE Transactions on Wireless Communications</em>, vol. 9, no. 7, 2010.</li>
+      </ol>
+    </section>
+
+    <footer class="cv-foot">
+      <p class="gx-credit">Made with <a href="https://github.com/carsonhung/gamifiedUI">gamifiedUI</a></p>
+    </footer>
+  </main>
+
+</body>
+</html>
