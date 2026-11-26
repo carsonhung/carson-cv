@@ -44,9 +44,29 @@
       .cv-hero { grid-template-columns: 1fr; justify-items: center; text-align: center; }
       .cv-meta, .cv-stats, .cv-actions { justify-content: center; }
     }
+    @page { size: A4; margin: 12mm; }
     @media print {
-      .cv-actions { display: none; }
+      html, body {
+        background: var(--color-gx-page) !important;
+        color: var(--color-gx-on-page) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .cv { max-width: none; padding: 0; gap: 0.85rem; }
+      .cv-print, .cv-top { display: none !important; }
+      .cv-actions a { box-shadow: none !important; transform: none !important; }
+      .gx-icon { animation: none !important; }
+      .gx-panel, .gx-quest, .gx-textbox, .gx-card, .gx-accordion, .gx-frame, .gx-table-wrap {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .gx-accordion-body { display: block !important; }
+      .gx-accordion > summary { list-style: none; }
+      .gx-accordion > summary::-webkit-details-marker { display: none; }
+      a[href]::after { content: none; }
+      .cv-print-links { display: block; margin-top: 0.5rem; font-size: 0.8rem; }
     }
+    .cv-print-links { display: none; }
   </style>
 </head>
 <body>
@@ -54,6 +74,9 @@
 
     <header class="cv-top">
       <p>Player select · CV 2026</p>
+      <button type="button" class="gx-btn gx-btn-sm cv-print" id="print-cv">
+        <span class="gx-icon gx-icon-sm gx-i-file" aria-hidden="true"></span>Print PDF
+      </button>
     </header>
 
     <section class="gx-panel cv-hero" aria-labelledby="name">
@@ -80,6 +103,7 @@
           <a class="gx-btn" href="https://github.com/carsonhung"><span class="gx-icon gx-icon-sm gx-ia-link gx-icon-hover-play" aria-hidden="true"></span>GitHub</a>
           <a class="gx-btn gx-btn-ghost" href="https://carsonhung.github.io/gamifiedUI/"><span class="gx-icon gx-icon-sm gx-ia-game-console gx-icon-hover-play" aria-hidden="true"></span>gamifiedUI</a>
         </div>
+        <p class="cv-print-links">carsonks@gmail.com · github.com/carsonhung · North Point, Hong Kong</p>
       </div>
     </section>
 
@@ -259,6 +283,31 @@
       <p class="gx-credit">Made with <a href="https://github.com/carsonhung/gamifiedUI">gamifiedUI</a></p>
     </footer>
   </main>
+  <script>
+    const printBtn = document.getElementById('print-cv');
+    const jobDetails = Array.from(document.querySelectorAll('details.gx-accordion[name="jobs"]'));
+    const openBeforePrint = new Map();
 
+    function preparePrint() {
+      jobDetails.forEach((el) => {
+        openBeforePrint.set(el, el.open);
+        el.open = true;
+      });
+    }
+
+    function restoreAfterPrint() {
+      jobDetails.forEach((el) => {
+        if (openBeforePrint.has(el)) el.open = openBeforePrint.get(el);
+      });
+      openBeforePrint.clear();
+    }
+
+    printBtn.addEventListener('click', () => {
+      preparePrint();
+      window.print();
+    });
+    window.addEventListener('beforeprint', preparePrint);
+    window.addEventListener('afterprint', restoreAfterPrint);
+  </script>
 </body>
 </html>
